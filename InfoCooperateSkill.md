@@ -15,7 +15,7 @@
 		- [英文版](https://guides.github.com/features/mastering-markdown/)
 		- [中文完整版](http://blog.leanote.com/post/freewalk/Markdown-%E8%AF%AD%E6%B3%95%E6%89%8B%E5%86%8C)
 	- MarkDown 编辑器推荐，依据个人喜好
-	 	- [Marxico](http://marxi.co/) ,专为 Evernote 打造的MarkDown编辑器，文件可同步到 Evernote
+	 	- [Marxico](http://marxi.co/) ,专为 Evernote 打造的 MarkDown 编辑器，文件可同步到 Evernote
 	 	- [TextMate](http://macromates.com/)，功能超级强大
 		- [MWeb](http://zh.mweb.im/) ，功能同样强大
 
