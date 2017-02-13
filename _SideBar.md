@@ -1,5 +1,5 @@
 - [社群简介](InfoClub)
-- [协作工具](InfoCooprateSkill)
+- [协作工具](InfoCooperateSkill)
 - [阅读书单](InfoBookList)
 - [读书笔记](InfoNote)
 - [社群分享](InfoShare)
