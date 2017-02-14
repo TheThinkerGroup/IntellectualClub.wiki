@@ -5,7 +5,8 @@
 ## 社群简介
 
 ## 协作工具
-
+ - [工具清单](InfoCooperateSkill)
+ - [会员 Github 向导](InfoGithubSimpleGuide.md)
 ## 阅读书单
 
 ## 读书笔记
@@ -13,5 +14,5 @@
 ## 社群分享
 
 ## CHANGELOG
-
+- 20170214 黄忠修改
 - 20170212 黄忠创建
