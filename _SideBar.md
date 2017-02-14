@@ -1,6 +1,6 @@
 - [社群简介](InfoClub)
 - [协作工具](InfoCooperateSkill)
-	- [Github's 极客思维](InfoGithubSimpleGuide.md)
+	- [Github's 极客思维](InfoGithubSimpleGuide)
 - [阅读书单](InfoBookList)
 - [读书笔记](InfoNote)
 - [社群分享](InfoShare)
