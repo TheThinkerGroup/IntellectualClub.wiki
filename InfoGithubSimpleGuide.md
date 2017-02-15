@@ -3,9 +3,7 @@
 > ## 欢迎进入极客的世界
 
 ## 创建个体
-来到一个新世界，给自己换一套新装，建议新建一个邮箱，用来接收**极客世界** Github 中自己关注的信息。
-
-[注册入口](https://github.com/join?source=header-home)
+来到一个新世界，给自己换一套新装，建议新建一个邮箱，用来接收**极客世界** Github 中自己关注的信息。[注册入口](https://github.com/join?source=header-home)
 
 注册完成之后，登入邮箱完成注册验证，才能登入。
 [登入入口](https://github.com/login)
