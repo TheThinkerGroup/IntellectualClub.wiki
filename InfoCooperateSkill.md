@@ -26,8 +26,3 @@
 	    - [Guide-1](https://git-scm.com/book/zh/v2)
 	- [如何使用 issues](https://guides.github.com/features/issues/)
 	- [Client 客户端试用](https://try.github.io/levels/1/challenges/1)
-
-- GitBook （非必须掌握）
-    - GitHub 仓库内容发布为 GitBook 形式
-	- 学员创建自己的图书
-    - 社群共创图书
